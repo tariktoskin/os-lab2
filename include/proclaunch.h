@@ -8,8 +8,8 @@ extern "C" {
 #endif
 
 typedef struct {
-    intptr_t handle; /* Windows: HANDLE процесса */
-    long pid;        /* PID процесса */
+    intptr_t handle;   /* Windows: HANDLE процесса */
+    long     pid;      /* PID процесса */
 } pl_process;
 
 /* Запустить в фоне. argv завершается NULL. 0 - успех, -1 - ошибка. */
@@ -24,5 +24,5 @@ int pl_poll(pl_process *proc, int *exit_code);
 #ifdef __cplusplus
 }
 #endif
-
 #endif
+
