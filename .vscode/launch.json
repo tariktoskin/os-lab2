@@ -5,7 +5,7 @@
       "name": "Debug hello (gdb)",
       "type": "cppdbg",
       "request": "launch",
-      "program": "${workspaceFolder}/build/hello",
+      build/proctest,
       "cwd": "${workspaceFolder}",
       "MIMode": "gdb",
       "preLaunchTask": "build",
